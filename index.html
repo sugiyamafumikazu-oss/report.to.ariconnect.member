@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>会議議事録｜特定非営利活動法人ありコネクト 自立援助ホーム開所に伴う打合せ（2026年7月3日）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F4F6F5;
+    --surface:#FFFFFF;
+    --ink:#1E2A2E;
+    --muted:#5B6A6F;
+    --line:#E1E7E6;
+    --teal:#2C6E67;
+    --teal-deep:#204F4A;
+    --teal-soft:#E8F0EE;
+    --amber:#9C6A16;
+    --amber-soft:#F5EEDC;
+    --font-serif:"Noto Serif JP","Yu Mincho","YuMincho","Hiragino Mincho ProN",serif;
+    --font-sans:"Noto Sans JP","Yu Gothic","YuGothic","Hiragino Kaku Gothic ProN","Meiryo",sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--font-sans);
+    font-size:16px;
+    line-height:1.85;
+    font-feature-settings:"palt";
+    letter-spacing:.01em;
+  }
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px 72px;}
+
+  /* ---- Masthead ---- */
+  header.mast{
+    padding:56px 0 30px;
+    border-bottom:2px solid var(--ink);
+  }
+  .eyebrow{
+    font-size:12px;letter-spacing:.34em;text-transform:uppercase;
+    color:var(--teal);font-weight:700;margin:0 0 18px;
+  }
+  .eyebrow::before{content:"";display:inline-block;width:26px;height:2px;background:var(--teal);vertical-align:middle;margin-right:12px;transform:translateY(-3px);}
+  h1.title{
+    font-family:var(--font-serif);
+    font-weight:700;
+    font-size:clamp(23px,4.4vw,34px);
+    line-height:1.4;
+    margin:0 0 6px;
+    letter-spacing:.02em;
+  }
+  .subtitle{font-size:15px;color:var(--muted);margin:0;}
+
+  /* ---- Meta table ---- */
+  .meta{
+    margin:26px 0 0;
+    display:grid;
+    grid-template-columns:auto 1fr;
+    gap:2px 0;
+    font-size:14.5px;
+  }
+  .meta dt{
+    color:var(--teal-deep);font-weight:700;
+    padding:7px 22px 7px 0;white-space:nowrap;
+    border-bottom:1px solid var(--line);
+  }
+  .meta dd{
+    margin:0;padding:7px 0;
+    border-bottom:1px solid var(--line);
+  }
+  .fillin{color:var(--amber);font-weight:500;}
+
+  /* ---- Org card ---- */
+  .orgcard{
+    margin-top:30px;
+    background:var(--teal-soft);
+    border:1px solid #CFE0DC;
+    border-radius:12px;
+    padding:22px 24px;
+  }
+  .orgcard h2{
+    font-family:var(--font-serif);font-size:16px;margin:0 0 12px;letter-spacing:.04em;
+    color:var(--teal-deep);
+  }
+  .orgcard dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 18px;font-size:14px;}
+  .orgcard dt{color:var(--muted);white-space:nowrap;}
+  .orgcard dd{margin:0;font-weight:500;}
+
+  /* ---- Summary strip ---- */
+  .summary{margin-top:44px;}
+  .summary .lead{
+    font-family:var(--font-serif);font-size:17px;color:var(--teal-deep);
+    margin:0 0 16px;letter-spacing:.03em;
+  }
+  .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;}
+  .chip{
+    background:var(--surface);border:1px solid var(--line);border-radius:10px;
+    padding:14px 16px;border-left:3px solid var(--teal);
+  }
+  .chip .k{font-size:11.5px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase;font-weight:700;display:block;margin-bottom:3px;}
+  .chip .v{font-size:15px;font-weight:700;line-height:1.5;}
+
+  /* ---- Sections ---- */
+  main{margin-top:56px;}
+  .agitem{
+    display:grid;
+    grid-template-columns:52px 1fr;
+    gap:0 22px;
+    padding:30px 0;
+    border-top:1px solid var(--line);
+  }
+  .agitem:first-child{border-top:2px solid var(--ink);}
+  .num{
+    font-family:var(--font-serif);
+    font-size:22px;font-weight:700;color:var(--teal);
+    line-height:1.3;
+    padding-top:2px;
+  }
+  .agbody h3{
+    font-size:18px;margin:0 0 12px;font-weight:700;letter-spacing:.02em;line-height:1.5;
+  }
+  .agbody ul{margin:0;padding:0;list-style:none;}
+  .agbody li{
+    position:relative;padding-left:20px;margin:0 0 8px;
+  }
+  .agbody li::before{
+    content:"";position:absolute;left:2px;top:.72em;
+    width:6px;height:6px;border-radius:50%;background:var(--teal);
+  }
+  .agbody li:last-child{margin-bottom:0;}
+  .agbody p{margin:0 0 8px;}
+  .note{
+    display:block;margin-top:12px;font-size:13.5px;color:var(--muted);
+    padding:11px 14px;background:#F0F3F2;border-radius:8px;line-height:1.7;
+  }
+  .note.attn{background:var(--amber-soft);color:#6f4c0f;}
+  strong.hl{color:var(--teal-deep);}
+
+  /* ---- Shift timeline ---- */
+  .timeline{margin:18px 0 4px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px 18px 14px;}
+  .tl-row{display:grid;grid-template-columns:66px 1fr;align-items:center;gap:12px;margin-bottom:12px;}
+  .tl-row:last-of-type{margin-bottom:6px;}
+  .tl-label{font-size:13px;font-weight:700;color:var(--teal-deep);text-align:right;}
+  .tl-track{position:relative;height:26px;background:#EEF2F1;border-radius:6px;overflow:hidden;}
+  .bar{position:absolute;top:0;height:100%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#fff;white-space:nowrap;}
+  .bar.work{background:var(--teal);}
+  .bar.work2{background:var(--teal-deep);}
+  .bar.rest{background:repeating-linear-gradient(45deg,#D6DEDC,#D6DEDC 6px,#E7ECEB 6px,#E7ECEB 12px);color:var(--muted);}
+  .tl-axis{position:relative;height:16px;margin-left:78px;margin-top:2px;border-top:1px solid var(--line);}
+  .tick{position:absolute;top:0;font-size:10.5px;color:var(--muted);transform:translateX(-50%);}
+  .tick::before{content:"";position:absolute;top:-5px;left:50%;width:1px;height:4px;background:var(--line);}
+  .tl-legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:12px;font-size:11.5px;color:var(--muted);}
+  .tl-legend span{display:inline-flex;align-items:center;gap:6px;}
+  .sw{width:14px;height:10px;border-radius:2px;display:inline-block;}
+  .sw.work{background:var(--teal);} .sw.work2{background:var(--teal-deep);}
+  .sw.rest{background:repeating-linear-gradient(45deg,#D6DEDC,#D6DEDC 4px,#E7ECEB 4px,#E7ECEB 8px);}
+
+  /* ---- Action table ---- */
+  .actions{margin-top:56px;}
+  .actions h2{font-family:var(--font-serif);font-size:20px;margin:0 0 6px;letter-spacing:.03em;}
+  .actions .cap{font-size:13.5px;color:var(--muted);margin:0 0 18px;}
+  table{width:100%;border-collapse:collapse;font-size:14.5px;}
+  thead th{
+    text-align:left;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
+    color:#fff;background:var(--teal-deep);font-weight:700;padding:11px 14px;
+  }
+  thead th:first-child{border-radius:8px 0 0 0;}
+  thead th:last-child{border-radius:0 8px 0 0;}
+  tbody td{padding:13px 14px;border-bottom:1px solid var(--line);vertical-align:top;background:var(--surface);}
+  tbody tr:last-child td{border-bottom:none;}
+  td .who{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:20px;background:var(--teal-soft);color:var(--teal-deep);white-space:nowrap;}
+  td .who.np{background:var(--amber-soft);color:#6f4c0f;}
+  td .due{color:var(--muted);font-size:13.5px;white-space:nowrap;}
+
+  /* ---- Footer ---- */
+  footer{
+    margin-top:60px;padding-top:24px;border-top:2px solid var(--ink);
+    font-size:13px;color:var(--muted);line-height:1.9;
+  }
+  footer .firm{font-family:var(--font-serif);color:var(--ink);font-size:15px;font-weight:700;letter-spacing:.03em;}
+  footer .disc{margin-top:14px;font-size:12.5px;}
+
+  a{color:var(--teal-deep);}
+
+  @media (max-width:560px){
+    body{font-size:15px;line-height:1.8;}
+    .wrap{padding:0 16px 56px;}
+    header.mast{padding:40px 0 24px;}
+    .agitem{grid-template-columns:38px 1fr;gap:0 14px;}
+    .num{font-size:18px;}
+    .meta{grid-template-columns:1fr;}
+    .meta dt{border-bottom:none;padding-bottom:0;}
+    .meta dd{padding-top:2px;margin-bottom:6px;}
+    .tl-row{grid-template-columns:52px 1fr;gap:8px;}
+    .tl-label{font-size:11.5px;}
+    .tl-axis{margin-left:60px;}
+  }
+
+  @media print{
+    body{background:#fff;font-size:11.5pt;line-height:1.7;}
+    .wrap{max-width:100%;padding:0;}
+    .chip,.timeline,tbody td,.orgcard{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .agitem{break-inside:avoid;}
+    .actions,.timeline{break-inside:avoid;}
+    a{text-decoration:none;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="mast">
+    <p class="eyebrow">会議議事録 / Minutes</p>
+    <h1 class="title">特定非営利活動法人ありコネクト<br>自立援助ホーム開所に伴う 労務・給与体制 打合せ</h1>
+    <p class="subtitle">就業規則の制定・給与計算体制・助成金活用・勤務シフトに関する協議</p>
+
+    <dl class="meta">
+      <dt>日時</dt><dd>2026年7月3日（金）10:00 〜</dd>
+      <dt>場所</dt><dd><span class="fillin">（※開催場所をご追記ください）</span></dd>
+      <dt>出席者</dt><dd><span class="fillin">（※ご出席の皆さまのお名前をご追記ください）</span></dd>
+      <dt>記録・作成</dt><dd>社会保険労務士法人キャリアデザイン</dd>
+      <dt>作成日</dt><dd>2026年7月4日</dd>
+    </dl>
+
+    <section class="orgcard">
+      <h2>法人・施設の概要</h2>
+      <dl>
+        <dt>法人名</dt><dd>特定非営利活動法人ありコネクト</dd>
+        <dt>代表者</dt><dd>理事長　渡邉 良美</dd>
+        <dt>所在地</dt><dd>静岡県三島市谷田</dd>
+        <dt>開設事業</dt><dd>自立援助ホーム（児童自立生活援助事業）</dd>
+        <dt>開所日</dt><dd>2026年9月1日／定員6名</dd>
+      </dl>
+    </section>
+  </header>
+
+  <section class="summary">
+    <p class="lead">本日の主な決定・確認事項</p>
+    <div class="chips">
+      <div class="chip"><span class="k">開所</span><span class="v">2026年9月1日・定員6名</span></div>
+      <div class="chip"><span class="k">当事務所の役割</span><span class="v">就業規則制定・給与計算体制の構築・継続支援</span></div>
+      <div class="chip"><span class="k">助成金</span><span class="v">特定求職者雇用開発助成金を<br>ネクシオ紹介ルートで活用案内</span></div>
+      <div class="chip"><span class="k">給与</span><span class="v">15日締め・末日払い（FBデータ処理を提案）</span></div>
+      <div class="chip"><span class="k">宿直</span><span class="v">全時間を給与支払い／宿日直許可は取得しない方針</span></div>
+      <div class="chip"><span class="k">残業</span><span class="v">申請制での運用を推奨</span></div>
+    </div>
+  </section>
+
+  <main>
+
+    <article class="agitem">
+      <div class="num">01</div>
+      <div class="agbody">
+        <h3>法人・施設の概要</h3>
+        <ul>
+          <li>特定非営利活動法人ありコネクトが、<strong class="hl">自立援助ホームを2026年9月1日に開所</strong>する運びとなった。定員は6名。</li>
+          <li>当該施設は児童自立生活援助事業（自立援助ホーム）として運営される。</li>
+          <li>法人の詳細資料は、Googleドライブ内の法人フォルダに格納されているため、必要に応じて参照する。</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="agitem">
+      <div class="num">02</div>
+      <div class="agbody">
+        <h3>開所時の人員体制</h3>
+        <ul>
+          <li>理事は10名近くが在籍。</li>
+          <li>常勤理事として<strong class="hl">多家氏</strong>が常駐する。</li>
+          <li>そのほか、月給制の職員が1名、時給制の職員が5名。</li>
+          <li>上記体制で開所（創業）する。</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="agitem">
+      <div class="num">03</div>
+      <div class="agbody">
+        <h3>当事務所（キャリアデザイン）の支援内容</h3>
+        <ul>
+          <li>就業規則の制定を、一通り当事務所で行う。</li>
+          <li>給与計算システムの構築を行う。</li>
+          <li>以後、労務面を継続的にサポートしていく。</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="agitem">
+      <div class="num">04</div>
+      <div class="agbody">
+        <h3>特定求職者雇用開発助成金の活用</h3>
+        <ul>
+          <li>関連会社である株式会社ネクシオが職業紹介機関であることを踏まえ、<strong class="hl">ネクシオの紹介によって採用する場合、特定求職者雇用開発助成金の対象となり得る</strong>旨を案内した。</li>
+        </ul>
+        <span class="note">対象労働者の要件・支給額等の詳細は、採用計画に合わせて別途整理する。</span>
+      </div>
+    </article>
+
+    <article class="agitem">
+      <div class="num">05</div>
+      <div class="agbody">
+        <h3>勤務時間・シフト（定時）</h3>
+        <ul>
+          <li>早番：6:00 〜 14:00</li>
+          <li>遅番：12:00 〜 20:00</li>
+          <li>宿直：19:00 〜 翌0:00（勤務）／ 0:00 〜 5:00（休憩・就寝）／ 5:00 〜 7:00（勤務）</li>
+          <li>日直勤務についても導入を検討する（ありコネクト側で検討）。</li>
+          <li>休日は基本的に設けず、シフトによって調整する。</li>
+          <li>主な業務内容は、入所者のお世話。</li>
+        </ul>
+
+        <div class="timeline" aria-label="勤務シフトの時間帯（24時間表示）">
+          <div class="tl-row">
+            <div class="tl-label">早番</div>
+            <div class="tl-track">
+              <div class="bar work" style="left:25%;width:33.33%;">6:00–14:00</div>
+            </div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-label">遅番</div>
+            <div class="tl-track">
+              <div class="bar work" style="left:50%;width:33.33%;">12:00–20:00</div>
+            </div>
+          </div>
+          <div class="tl-row">
+            <div class="tl-label">宿直</div>
+            <div class="tl-track">
+              <div class="bar rest" style="left:0;width:20.83%;">休憩</div>
+              <div class="bar work2" style="left:20.83%;width:8.33%;">勤務</div>
+              <div class="bar work" style="left:79.17%;width:20.83%;">19:00–</div>
+            </div>
+          </div>
+          <div class="tl-axis">
+            <span class="tick" style="left:0%;">0</span>
+            <span class="tick" style="left:25%;">6</span>
+            <span class="tick" style="left:50%;">12</span>
+            <span class="tick" style="left:75%;">18</span>
+            <span class="tick" style="left:100%;">24</span>
+          </div>
+          <div class="tl-legend">
+            <span><i class="sw work"></i>勤務</span>
+            <span><i class="sw rest"></i>休憩（就寝）</span>
+            <span>※宿直は19:00〜翌7:00にわたる勤務（0:00〜5:00は休憩）</span>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="agitem">
+      <div class="num">06</div>
+      <div class="agbody">
+        <h3>宿直・宿日直許可の取扱い</h3>
+        <ul>
+          <li>上記の宿直勤務については、<strong class="hl">全時間を給与として支払う</strong>方針とする。</li>
+          <li>そのため、宿日直勤務の許可（宿直許可）を取得するのではなく、現状のままで差し支えないと当事務所より回答した。</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="agitem">
+      <div class="num">07</div>
+      <div class="agbody">
+        <h3>残業の取扱い</h3>
+        <ul>
+          <li>残業は、申請制で行うことを推奨した。</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="agitem">
+      <div class="num">08</div>
+      <div class="agbody">
+        <h3>給与（締日・支払日・計算方法）</h3>
+        <ul>
+          <li>給与の締め日・支払日は、<strong class="hl">15日締め・末日払い</strong>を提案した。</li>
+          <li>給与計算・振込については、FB（ファームバンキング）データを用いた処理も一案として提案した。</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="agitem">
+      <div class="num">09</div>
+      <div class="agbody">
+        <h3>就業規則の制定</h3>
+        <ul>
+          <li>就業規則の制定は、一通り当事務所で行う旨を伝えた。</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="agitem">
+      <div class="num">10</div>
+      <div class="agbody">
+        <h3>IT導入補助金等の確認（宿題）</h3>
+        <ul>
+          <li>会計ソフトや機器について、<strong class="hl">本年度は何が補助対象になっているか</strong>を調べることとした。</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="agitem">
+      <div class="num">11</div>
+      <div class="agbody">
+        <h3>当社使用システムのご案内</h3>
+        <ul>
+          <li>当事務所の社労士システムは、エムケイシステムの「社労夢（シャロウム）」を使用している。</li>
+          <li>本体に付随する「ネットde顧問」を組み合わせ、勤怠管理や明細表示などを行う。</li>
+        </ul>
+      </div>
+    </article>
+
+  </main>
+
+  <section class="actions">
+    <h2>今後の対応事項</h2>
+    <p class="cap">開所（2026年9月1日）に向けた主なアクションです。担当・期限は目安のため、必要に応じて調整してください。</p>
+    <table>
+      <thead>
+        <tr><th>対応事項</th><th>担当</th><th>目安</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>就業規則の制定</td><td><span class="who">当事務所</span></td><td class="due">開所前</td></tr>
+        <tr><td>給与計算システムの構築</td><td><span class="who">当事務所</span></td><td class="due">開所前</td></tr>
+        <tr><td>特定求職者雇用開発助成金の紹介ルート整理・案内</td><td><span class="who">当事務所</span>／<span class="who">ネクシオ</span></td><td class="due">採用計画に合わせて</td></tr>
+        <tr><td>日直勤務の導入要否の検討</td><td><span class="who np">ありコネクト</span></td><td class="due">開所前</td></tr>
+        <tr><td>IT導入補助金等の対象調査（会計ソフト・機器）</td><td><span class="who">当事務所</span></td><td class="due">次回まで</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <footer>
+    <span class="firm">社会保険労務士法人キャリアデザイン</span><br>
+    〒411-0035 静岡県三島市大宮町三丁目2番12号／TEL 055-960-9323
+    <p class="disc">※本議事録は打合せ時のメモに基づき作成しています。記載内容にお気づきの点や補足がございましたら、当事務所までご連絡ください。</p>
+  </footer>
+
+</div>
+</body>
+</html>
